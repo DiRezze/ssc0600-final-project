@@ -1,0 +1,648 @@
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.00000] opening C:\USP2025\Aulas2025-1\SSC0601-LabICC\Trabalho-FINAL\Trabalho-JOGO\trabalho_icc-demo2\bin\Debug\allegro5.cfg r
+system   D            wsystem.c:891  _al_win_safe_load_library        [   0.00000] PathFindOnPath found: C:\Windows\system32\shcore.dll
+system   D            wsystem.c:797  load_library_at_path             [   0.00000] Calling LoadLibrary C:\Windows\system32\shcore.dll
+system   I            wsystem.c:800  load_library_at_path             [   0.00000] Loaded C:\Windows\system32\shcore.dll
+system   I             system.c:272  al_install_system                [   0.00000] Allegro version: 5.2.10
+audio-dsound I           dsound.cpp:275  _dsound_open                     [   0.00031] Starting DirectSound...
+audio-dsound D           dsound.cpp:288  _dsound_open                     [   0.02602] DirectSoundCreate8 succeeded
+audio-dsound I           dsound.cpp:77   get_window                       [   0.02610] Using desktop window: 000000000001000c
+audio    I              audio.c:391  do_install_audio                 [   0.02615] Using DirectSound driver
+system   D            wsystem.c:891  _al_win_safe_load_library        [   0.02637] PathFindOnPath found: C:\Windows\system32\d3d9.dll
+system   D            wsystem.c:797  load_library_at_path             [   0.02639] Calling LoadLibrary C:\Windows\system32\d3d9.dll
+system   I            wsystem.c:800  load_library_at_path             [   0.02856] Loaded C:\Windows\system32\d3d9.dll
+d3d      I         d3d_disp.cpp:679  d3d_init_display                 [   0.06849] Render-to-texture: 1
+d3d      I         d3d_disp.cpp:1780 d3d_create_display_locked        [   0.06953] faux_fullscreen=0
+d3d      D         d3d_disp.cpp:1781 d3d_create_display_locked        [   0.06956] al_display=0000000000f79b20
+d3d      D         d3d_disp.cpp:1782 d3d_create_display_locked        [   0.06957] al_display->vt=0000000000f799a0
+d3d      I d3d_display_formats.cpp:144  _al_d3d_generate_display_format_list [   0.07905] found 192 format combinations
+display  D   display_settings.c:214  debug_display_settings           [   0.07911] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07913] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07913] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07914] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07915] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07916] Score is : 726
+display  D   display_settings.c:214  debug_display_settings           [   0.07916] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07917] Score is : 721
+display  D   display_settings.c:214  debug_display_settings           [   0.07918] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07919] Score is : 717
+display  D   display_settings.c:214  debug_display_settings           [   0.07919] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07920] Score is : 715
+display  D   display_settings.c:214  debug_display_settings           [   0.07921] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07922] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07922] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07923] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07929] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07931] Score is : 726
+display  D   display_settings.c:214  debug_display_settings           [   0.07931] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07932] Score is : 721
+display  D   display_settings.c:214  debug_display_settings           [   0.07933] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07934] Score is : 717
+display  D   display_settings.c:214  debug_display_settings           [   0.07934] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07935] Score is : 715
+display  D   display_settings.c:214  debug_display_settings           [   0.07936] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07937] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07937] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07938] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07939] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07940] Score is : 726
+display  D   display_settings.c:214  debug_display_settings           [   0.07940] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07941] Score is : 721
+display  D   display_settings.c:214  debug_display_settings           [   0.07942] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07942] Score is : 717
+display  D   display_settings.c:214  debug_display_settings           [   0.07943] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07944] Score is : 715
+display  D   display_settings.c:214  debug_display_settings           [   0.07945] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07945] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07946] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07947] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07947] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07948] Score is : 726
+display  D   display_settings.c:214  debug_display_settings           [   0.07949] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07950] Score is : 721
+display  D   display_settings.c:214  debug_display_settings           [   0.07950] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07951] Score is : 717
+display  D   display_settings.c:214  debug_display_settings           [   0.07952] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07953] Score is : 715
+display  D   display_settings.c:214  debug_display_settings           [   0.07953] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07954] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07955] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07956] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07956] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07957] Score is : 726
+display  D   display_settings.c:214  debug_display_settings           [   0.07958] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07959] Score is : 721
+display  D   display_settings.c:214  debug_display_settings           [   0.07959] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07960] Score is : 717
+display  D   display_settings.c:214  debug_display_settings           [   0.07961] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07962] Score is : 715
+display  D   display_settings.c:214  debug_display_settings           [   0.07962] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07963] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07964] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07964] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07965] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07966] Score is : 726
+display  D   display_settings.c:214  debug_display_settings           [   0.07967] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07967] Score is : 721
+display  D   display_settings.c:214  debug_display_settings           [   0.07968] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07969] Score is : 717
+display  D   display_settings.c:214  debug_display_settings           [   0.07969] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07970] Score is : 715
+display  D   display_settings.c:214  debug_display_settings           [   0.07971] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07973] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07974] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07974] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07975] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07976] Score is : 726
+display  D   display_settings.c:214  debug_display_settings           [   0.07976] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07977] Score is : 721
+display  D   display_settings.c:214  debug_display_settings           [   0.07978] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07979] Score is : 717
+display  D   display_settings.c:214  debug_display_settings           [   0.07980] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07980] Score is : 715
+display  D   display_settings.c:214  debug_display_settings           [   0.07981] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07982] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07982] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07983] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.07984] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07985] Score is : 726
+display  D   display_settings.c:214  debug_display_settings           [   0.07985] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07986] Score is : 721
+display  D   display_settings.c:214  debug_display_settings           [   0.07987] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07987] Score is : 717
+display  D   display_settings.c:214  debug_display_settings           [   0.07988] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.07989] Score is : 715
+display  D   display_settings.c:214  debug_display_settings           [   0.07990] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.07990] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.07991] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.07992] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.07993] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.07993] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.07994] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.07995] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.07995] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.07996] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.07997] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.07998] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.07998] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.07999] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08000] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08001] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08003] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08004] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08005] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08006] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08006] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08007] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08008] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08009] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08009] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08010] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08011] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08012] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08012] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08013] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08014] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08014] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08015] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08016] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08017] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08017] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08018] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08019] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08020] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08021] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08021] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08022] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08023] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08023] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08024] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08025] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08026] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08027] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08027] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08028] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08029] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08029] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08030] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08031] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08032] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08032] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08033] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08034] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08034] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08035] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08036] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08037] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08037] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08038] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08039] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08040] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08040] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08041] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08042] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08042] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08043] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08044] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08045] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08045] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08046] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08047] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08048] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08048] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08049] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08050] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08050] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08051] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08052] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08053] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08053] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08054] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08055] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08055] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08056] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08057] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08058] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08058] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08059] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08060] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08060] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08061] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08062] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08063] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08063] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08064] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08065] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08066] Score is : 598
+display  D   display_settings.c:214  debug_display_settings           [   0.08066] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08067] Score is : 593
+display  D   display_settings.c:214  debug_display_settings           [   0.08068] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08068] Score is : 589
+display  D   display_settings.c:214  debug_display_settings           [   0.08069] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08070] Score is : 587
+display  D   display_settings.c:214  debug_display_settings           [   0.08071] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08072] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08072] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08073] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08074] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08074] Score is : 598
+display  D   display_settings.c:214  debug_display_settings           [   0.08075] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08076] Score is : 593
+display  D   display_settings.c:214  debug_display_settings           [   0.08077] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08077] Score is : 589
+display  D   display_settings.c:214  debug_display_settings           [   0.08078] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08079] Score is : 587
+display  D   display_settings.c:214  debug_display_settings           [   0.08079] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08080] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08081] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08082] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08082] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08083] Score is : 598
+display  D   display_settings.c:214  debug_display_settings           [   0.08084] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08084] Score is : 593
+display  D   display_settings.c:214  debug_display_settings           [   0.08085] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08086] Score is : 589
+display  D   display_settings.c:214  debug_display_settings           [   0.08087] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08087] Score is : 587
+display  D   display_settings.c:214  debug_display_settings           [   0.08088] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08089] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08090] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08090] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08091] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08092] Score is : 598
+display  D   display_settings.c:214  debug_display_settings           [   0.08092] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08095] Score is : 593
+display  D   display_settings.c:214  debug_display_settings           [   0.08096] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08096] Score is : 589
+display  D   display_settings.c:214  debug_display_settings           [   0.08097] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08098] Score is : 587
+display  D   display_settings.c:214  debug_display_settings           [   0.08099] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08099] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08100] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08101] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08101] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08102] Score is : 598
+display  D   display_settings.c:214  debug_display_settings           [   0.08103] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08104] Score is : 593
+display  D   display_settings.c:214  debug_display_settings           [   0.08104] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08105] Score is : 589
+display  D   display_settings.c:214  debug_display_settings           [   0.08106] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08106] Score is : 587
+display  D   display_settings.c:214  debug_display_settings           [   0.08107] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08108] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08109] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08109] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08110] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08111] Score is : 598
+display  D   display_settings.c:214  debug_display_settings           [   0.08111] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08112] Score is : 593
+display  D   display_settings.c:214  debug_display_settings           [   0.08113] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08114] Score is : 589
+display  D   display_settings.c:214  debug_display_settings           [   0.08114] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08115] Score is : 587
+display  D   display_settings.c:214  debug_display_settings           [   0.08116] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08116] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08117] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08118] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08119] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08120] Score is : 598
+display  D   display_settings.c:214  debug_display_settings           [   0.08120] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08121] Score is : 593
+display  D   display_settings.c:214  debug_display_settings           [   0.08122] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08123] Score is : 589
+display  D   display_settings.c:214  debug_display_settings           [   0.08123] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08124] Score is : 587
+display  D   display_settings.c:214  debug_display_settings           [   0.08125] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08126] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08126] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08127] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.08128] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08129] Score is : 598
+display  D   display_settings.c:214  debug_display_settings           [   0.08129] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08130] Score is : 593
+display  D   display_settings.c:214  debug_display_settings           [   0.08131] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08131] Score is : 589
+display  D   display_settings.c:214  debug_display_settings           [   0.08132] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:529  _al_score_display_settings       [   0.08133] Score is : 587
+display  D   display_settings.c:214  debug_display_settings           [   0.08134] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08134] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08135] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08136] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08137] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08137] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08138] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08139] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08140] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08140] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08141] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08142] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08143] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08143] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08144] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08145] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08146] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08146] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08147] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08148] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08149] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08149] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08150] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08151] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08152] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08152] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08153] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08154] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08154] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08155] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08156] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08157] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08157] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08158] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08159] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08159] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08160] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08161] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08162] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08162] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08163] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08164] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08165] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08165] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08166] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08167] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08168] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08168] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08169] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08170] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08170] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08171] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08172] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08173] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08174] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08175] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08175] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08176] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08177] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08177] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08178] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08179] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08180] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08180] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08181] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08182] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08182] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08183] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08184] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08185] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08185] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08186] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08187] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08188] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08188] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08189] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08190] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08191] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08191] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08192] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08193] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08193] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08194] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08195] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08195] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08196] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08197] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08198] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08198] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 2/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08199] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08200] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 3/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08200] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08201] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 4/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08202] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.08203] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 5/1
+display  D   display_settings.c:400  _al_score_display_settings       [   0.08203] Single Buffer requirement not met.
+d3d      D         d3d_disp.cpp:1677 d3d_create_display_internals     [   0.08205] Trying format 0.
+d3d      I         d3d_disp.cpp:1353 d3d_display_thread_proc          [   0.08236] Chose a display format: 23
+d3d      I         d3d_disp.cpp:1422 d3d_display_thread_proc          [   0.08242] Normal window.
+d3d      I         d3d_disp.cpp:786  d3d_create_device                [   0.11175] Using no depth stencil buffer
+d3d      D         d3d_disp.cpp:848  d3d_create_device                [   0.17193] BeginScene succeeded in create_device
+d3d      D         d3d_disp.cpp:856  d3d_create_device                [   0.17208] Success
+d3d      D         d3d_disp.cpp:1703 d3d_create_display_internals     [   0.17214] Resumed after wait.
+d3d      I         d3d_disp.cpp:1736 d3d_create_display_internals     [   0.17228] Format 0 succeeded.
+d3d      D         d3d_disp.cpp:1767 d3d_create_display_internals     [   0.17231] Returning d3d_display: 0000000000f79b20
+d3d      D         d3d_disp.cpp:1792 d3d_create_display_locked        [   0.17232] al_display=0000000000f79b20
+d3d      D         d3d_disp.cpp:1793 d3d_create_display_locked        [   0.17233] al_display->vt=0000000000f799a0
+system   D            wsystem.c:891  _al_win_safe_load_library        [   0.17269] PathFindOnPath found: C:\Windows\system32\d3dx9_43.dll
+system   D            wsystem.c:797  load_library_at_path             [   0.17271] Calling LoadLibrary C:\Windows\system32\d3dx9_43.dll
+system   I            wsystem.c:800  load_library_at_path             [   0.17320] Loaded C:\Windows\system32\d3dx9_43.dll
+d3dx9    I        d3d_d3dx9.cpp:88   _imp_load_d3dx9_module_version   [   0.17323] Module "d3dx9_43.dll" loaded.
+dtor     D               dtor.c:196  _al_register_destructor          [   0.17335] added dtor for queue 0000000002905b40, func 00007ffbfc20cd4e
+dtor     D               dtor.c:196  _al_register_destructor          [   0.17337] added dtor for timer 0000000002905c10, func 00007ffbfc220ffa
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.17338] opening ../../fontes/arial.ttf rb
+font     D                ttf.c:971  al_load_ttf_font_stretch_f       [   0.17379] Font ../../fontes/arial.ttf loaded with pixel size 0 x 20.
+font     D                ttf.c:973  al_load_ttf_font_stretch_f       [   0.17381]     ascent=19.0, descent=-5.0, height=23.0
+dtor     D               dtor.c:196  _al_register_destructor          [   0.17382] added dtor for ttf_font 00000000029041a0, func 00007ffbfc334a10
+audio-dsound D           dsound.cpp:322  _dsound_allocate_voice           [   0.17384] Allocating voice
+audio-dsound D           dsound.cpp:381  _dsound_allocate_voice           [   0.17384] Allocated voice
+dtor     D               dtor.c:196  _al_register_destructor          [   0.17386] added dtor for voice 0000000002906e20, func 00007ffbfc345bf2
+dtor     D               dtor.c:196  _al_register_destructor          [   0.17387] added dtor for mixer 0000000002906f60, func 00007ffbfc340d58
+audio-dsound D           dsound.cpp:477  _dsound_start_voice              [   0.17389] Starting voice
+audio-dsound D           dsound.cpp:505  _dsound_start_voice              [   0.17389] CreateSoundBuffer
+audio-dsound D           dsound.cpp:513  _dsound_start_voice              [   0.17543] CreateSoundBuffer succeeded
+audio-dsound D           dsound.cpp:519  _dsound_start_voice              [   0.17546] Starting _dsound_update thread
+audio-dsound I           dsound.cpp:529  _dsound_start_voice              [   0.17555] Voice started
+dtor     D               dtor.c:196  _al_register_destructor          [   0.17556] added dtor for sample_instance 0000000002907490, func 00007ffbfc33997c
+audio    D          kcm_mixer.c:121  _al_rechannel_matrix             [   0.17558] sample matrix:
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.17559] 
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.17560] 
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.17561] opening ../../sons/sound.wav rb
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.17577] opening ../../sons/sound.wav rb
+wav      E                wav.c:121  wav_open                         [   0.17582] Bad RIFF type.
+dtor     D               dtor.c:196  _al_register_destructor          [   0.17584] added dtor for sample 0000000002904530, func 00007ffbfc3423d8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.17614] added dtor for sample_instance 00000000029071a0, func 00007ffbfc33997c
+audio    D          kcm_mixer.c:121  _al_rechannel_matrix             [   0.17615] sample matrix:
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.17616]  0.707107 0.000000
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.17618]  0.000000 0.707107
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.17619] opening ../../sprites/sprite.png rb
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.17632] opening ../../sprites/sprite.png rb
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.17641] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.17642] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.17643] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.17643] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.17644] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.17645] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.17645] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.17646] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.17646] Fake format
+d3d      D         d3d_disp.cpp:1205 real_choose_bitmap_format        [   0.17647] Alpha doesn't match
+d3d      D         d3d_disp.cpp:1212 real_choose_bitmap_format        [   0.17648] Adapter format is 23
+d3d      D         d3d_disp.cpp:1215 real_choose_bitmap_format        [   0.17649] Found a format
+d3d      I         d3d_disp.cpp:2386 d3d_create_bitmap                [   0.17649] Chose bitmap format 9
+dtor     D               dtor.c:196  _al_register_destructor          [   0.17771] added dtor for bitmap 00000000029a0a60, func 00007ffbfc1e1bf8
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   0.17941] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   0.17945] _al_d3d_sync_bitmap (video) ref count == 1
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.18097] opening ../../images/mysha.pcx rb
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.18119] opening ../../images/mysha.pcx rb
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18126] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18127] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18128] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18129] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18129] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18130] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18131] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18131] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18132] Fake format
+d3d      D         d3d_disp.cpp:1205 real_choose_bitmap_format        [   0.18133] Alpha doesn't match
+d3d      D         d3d_disp.cpp:1212 real_choose_bitmap_format        [   0.18133] Adapter format is 23
+d3d      D         d3d_disp.cpp:1215 real_choose_bitmap_format        [   0.18134] Found a format
+d3d      I         d3d_disp.cpp:2386 d3d_create_bitmap                [   0.18135] Chose bitmap format 9
+dtor     D               dtor.c:196  _al_register_destructor          [   0.18168] added dtor for bitmap 000000000299e390, func 00007ffbfc1e1bf8
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18390] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18394] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18394] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18395] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18396] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18397] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18397] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18398] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.18399] Fake format
+d3d      D         d3d_disp.cpp:1205 real_choose_bitmap_format        [   0.18399] Alpha doesn't match
+d3d      D         d3d_disp.cpp:1212 real_choose_bitmap_format        [   0.18400] Adapter format is 23
+d3d      D         d3d_disp.cpp:1215 real_choose_bitmap_format        [   0.18401] Found a format
+d3d      I         d3d_disp.cpp:2386 d3d_create_bitmap                [   0.18401] Chose bitmap format 9
+font     D                ttf.c:243  alloc_glyph_region               [   0.18554] Glyph 38: 17x19 (20x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18559] Locking glyph region: 00000000029078e0 0 0 20 20
+font     D                ttf.c:167  unlock_current_page              [   0.18561] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18567] Glyph 79: 7x19 (8x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18568] Locking glyph region: 00000000029078e0 20 0 8 20
+font     D                ttf.c:167  unlock_current_page              [   0.18569] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18571] Glyph 76: 7x19 (8x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18572] Locking glyph region: 00000000029078e0 28 0 8 20
+font     D                ttf.c:167  unlock_current_page              [   0.18572] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18575] Glyph 84: 14x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18576] Locking glyph region: 00000000029078e0 36 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.18577] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18580] Glyph 88: 13x15 (16x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18581] Locking glyph region: 00000000029078e0 52 0 16 16
+font     D                ttf.c:167  unlock_current_page              [   0.18582] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18584] Glyph 72: 15x15 (16x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18585] Locking glyph region: 00000000029078e0 68 0 16 16
+font     D                ttf.c:167  unlock_current_page              [   0.18586] Unlocking page: 00000000029078e0
+font     D                ttf.c:475  cache_glyph                      [   0.18587] Glyph 3 has zero size.
+font     D                ttf.c:243  alloc_glyph_region               [   0.18589] Glyph 81: 13x15 (16x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18590] Locking glyph region: 00000000029078e0 84 0 16 16
+font     D                ttf.c:167  unlock_current_page              [   0.18591] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18593] Glyph 82: 15x15 (16x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18594] Locking glyph region: 00000000029078e0 100 0 16 16
+font     D                ttf.c:167  unlock_current_page              [   0.18595] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18597] Glyph 69: 14x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18598] Locking glyph region: 00000000029078e0 116 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.18604] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18607] Glyph 87: 10x19 (12x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18608] Locking glyph region: 00000000029078e0 132 0 12 20
+font     D                ttf.c:167  unlock_current_page              [   0.18609] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18615] Glyph 109: 15x18 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18616] Locking glyph region: 00000000029078e0 144 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.18617] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18619] Glyph 83: 14x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18620] Locking glyph region: 00000000029078e0 160 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.18621] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18624] Glyph 68: 15x15 (16x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18625] Locking glyph region: 00000000029078e0 176 0 16 16
+font     D                ttf.c:167  unlock_current_page              [   0.18626] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18628] Glyph 85: 10x15 (12x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18629] Locking glyph region: 00000000029078e0 192 0 12 16
+font     D                ttf.c:167  unlock_current_page              [   0.18630] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18633] Glyph 70: 14x15 (16x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18639] Locking glyph region: 00000000029078e0 204 0 16 16
+font     D                ttf.c:167  unlock_current_page              [   0.18641] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18644] Glyph 18: 10x19 (12x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18645] Locking glyph region: 00000000029078e0 220 0 12 20
+font     D                ttf.c:167  unlock_current_page              [   0.18647] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18650] Glyph 86: 14x15 (16x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18651] Locking glyph region: 00000000029078e0 232 0 16 16
+font     D                ttf.c:167  unlock_current_page              [   0.18652] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.18655] Glyph 80: 19x15 (20x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.18656] Locking glyph region: 00000000029078e0 248 0 20 16
+font     D                ttf.c:167  unlock_current_page              [   0.18657] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19032] Glyph 71: 14x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19036] Locking glyph region: 00000000029078e0 268 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.19039] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19043] Glyph 75: 13x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19044] Locking glyph region: 00000000029078e0 284 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.19045] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19053] Glyph 48: 19x19 (20x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19054] Locking glyph region: 00000000029078e0 300 0 20 20
+font     D                ttf.c:167  unlock_current_page              [   0.19055] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19057] Glyph 29: 7x14 (8x16)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19058] Locking glyph region: 00000000029078e0 320 0 8 16
+font     D                ttf.c:167  unlock_current_page              [   0.19059] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19061] Glyph 11: 9x23 (12x24)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19062] Locking glyph region: 00000000029078e0 328 0 12 24
+font     D                ttf.c:167  unlock_current_page              [   0.19063] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19066] Glyph 21: 15x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19067] Locking glyph region: 00000000029078e0 340 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.19068] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19071] Glyph 23: 15x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19071] Locking glyph region: 00000000029078e0 356 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.19072] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19074] Glyph 15: 7x9 (8x12)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19075] Locking glyph region: 00000000029078e0 372 0 8 12
+font     D                ttf.c:167  unlock_current_page              [   0.19076] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19079] Glyph 22: 15x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19080] Locking glyph region: 00000000029078e0 380 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.19081] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19084] Glyph 25: 15x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19085] Locking glyph region: 00000000029078e0 396 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.19086] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19088] Glyph 12: 9x23 (12x24)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19089] Locking glyph region: 00000000029078e0 412 0 12 24
+font     D                ttf.c:167  unlock_current_page              [   0.19090] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19129] Glyph 55: 16x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19133] Locking glyph region: 00000000029078e0 424 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.19135] Unlocking page: 00000000029078e0
+font     D                ttf.c:243  alloc_glyph_region               [   0.19138] Glyph 54: 17x19 (20x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.19139] Locking glyph region: 00000000029078e0 440 0 20 20
+font     D                ttf.c:167  unlock_current_page              [   0.19140] Unlocking page: 00000000029078e0
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   0.19472] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   0.19476] _al_d3d_sync_bitmap (video) ref count == 1
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   0.19505] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   0.19506] _al_d3d_sync_bitmap (video) ref count == 1
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   0.19550] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   0.19552] _al_d3d_sync_bitmap (video) ref count == 1
+font     D                ttf.c:243  alloc_glyph_region               [   0.80124] Glyph 24: 15x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.80130] Locking glyph region: 00000000029078e0 460 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.80144] Unlocking page: 00000000029078e0
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   0.80298] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   0.80303] _al_d3d_sync_bitmap (video) ref count == 1
+font     D                ttf.c:243  alloc_glyph_region               [   0.81775] Glyph 20: 10x19 (12x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.81781] Locking glyph region: 00000000029078e0 476 0 12 20
+font     D                ttf.c:167  unlock_current_page              [   0.81795] Unlocking page: 00000000029078e0
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   0.81928] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   0.81932] _al_d3d_sync_bitmap (video) ref count == 1
+font     D                ttf.c:243  alloc_glyph_region               [   0.83445] Glyph 27: 15x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   0.83454] Locking glyph region: 00000000029078e0 488 0 16 20
+font     D                ttf.c:167  unlock_current_page              [   0.83478] Unlocking page: 00000000029078e0
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   0.83600] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   0.83606] _al_d3d_sync_bitmap (video) ref count == 1
+font     D                ttf.c:243  alloc_glyph_region               [   1.03398] Glyph 19: 15x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   1.03404] Locking glyph region: 00000000029078e0 0 24 16 20
+font     D                ttf.c:167  unlock_current_page              [   1.03417] Unlocking page: 00000000029078e0
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   1.03518] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   1.03522] _al_d3d_sync_bitmap (video) ref count == 1
+font     D                ttf.c:243  alloc_glyph_region               [   1.06780] Glyph 28: 15x19 (16x20)
+font     D                ttf.c:287  alloc_glyph_region               [   1.06792] Locking glyph region: 00000000029078e0 16 24 16 20
+font     D                ttf.c:167  unlock_current_page              [   1.06810] Unlocking page: 00000000029078e0
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   1.06937] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   1.06947] _al_d3d_sync_bitmap (video) ref count == 1
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.02853] removed dtor for sample_instance 00000000029071a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.02860] removed dtor for sample 0000000002904530
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.02861] removed dtor for bitmap 00000000029a0a60
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.02881] removed dtor for ttf_font 00000000029041a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.02908] removed dtor for timer 0000000002905c10
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.02911] removed dtor for queue 0000000002905b40
+d3d      I         d3d_disp.cpp:910  d3d_destroy_display              [  14.02913] destroying display 0000000000f79b20 (current 0000000000000000)
+bitmap   D        bitmap_type.c:308  _al_convert_to_memory_bitmap     [  14.03053] converting display bitmap 000000000299e390 to memory bitmap
+dtor     D               dtor.c:196  _al_register_destructor          [  14.03059] added dtor for bitmap 00000000029078e0, func 00007ffbfc1e1bf8
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [  14.03126] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [  14.03130] _al_d3d_sync_bitmap (video) ref count == 1
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.03138] removed dtor for bitmap 00000000029078e0
+d3d      D         d3d_disp.cpp:894  d3d_destroy_display_internals    [  14.03143] waiting for display 0000000000f79b20's thread to end
+d3d      W         d3d_disp.cpp:603  d3d_destroy_device               [  14.04771] d3d_destroy_device: ref count not 0
+d3d      W         d3d_disp.cpp:603  d3d_destroy_device               [  14.04778] d3d_destroy_device: ref count not 0
+d3d      I         d3d_disp.cpp:1557 d3d_display_thread_proc          [  14.05987] d3d display thread exits
+dtor     D               dtor.c:116  _al_run_destructors              [  14.06148] calling dtor for bitmap 000000000299e390, func 00007ffbfc1e1bf8
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.06152] removed dtor for bitmap 000000000299e390
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.06154] removed dtor for sample_instance 0000000002907490
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.06154] removed dtor for mixer 0000000002906f60
+audio-dsound D           dsound.cpp:539  _dsound_stop_voice               [  14.06155] Stopping voice
+audio-dsound D           dsound.cpp:556  _dsound_stop_voice               [  14.06156] Joining thread
+audio-dsound D           dsound.cpp:562  _dsound_stop_voice               [  14.06433] Joined thread
+audio-dsound D           dsound.cpp:564  _dsound_stop_voice               [  14.06437] Destroying thread
+audio-dsound D           dsound.cpp:566  _dsound_stop_voice               [  14.06438] Thread destroyed
+audio-dsound D           dsound.cpp:573  _dsound_stop_voice               [  14.06438] Releasing buffer
+audio-dsound I           dsound.cpp:577  _dsound_stop_voice               [  14.06439] Voice stopped
+dtor     D               dtor.c:227  _al_unregister_destructor        [  14.06441] removed dtor for voice 0000000002906e20
+audio-dsound D           dsound.cpp:391  _dsound_deallocate_voice         [  14.06442] Deallocating voice
+audio-dsound D           dsound.cpp:396  _dsound_deallocate_voice         [  14.06442] Deallocated voice
+audio-dsound D           dsound.cpp:304  _dsound_close                    [  14.06443] Releasing device
+audio-dsound D           dsound.cpp:309  _dsound_close                    [  14.06591] Released device
+audio-dsound I           dsound.cpp:310  _dsound_close                    [  14.06595] DirectSound closed

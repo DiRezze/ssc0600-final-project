@@ -1,0 +1,19 @@
+ALLEGRO Manual 
+**************
+
+Line:
+https://www.allegro.cc/manual/5/al_draw_rectangle 
+https://man.archlinux.org/man/extra/allegro/al_draw_line.3.en
+
+Rectangle
+https://www.allegro.cc/manual/5/al_draw_rectangle
+https://man.archlinux.org/man/extra/allegro/al_draw_rectangle.3.en
+
+Ellipse/Circle
+https://www.allegro.cc/manual/5/al_draw_ellipse 
+https://man.archlinux.org/man/extra/allegro/al_draw_ellipse.3.en
+
+BITMAP
+https://www.allegro.cc/manual/5/al_draw_bitmap
+https://man.archlinux.org/man/extra/allegro/al_draw_bitmap.3.en
+
